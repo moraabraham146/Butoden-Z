@@ -1,0 +1,6 @@
+{
+  "name": "Butoden Z — Lucha Pixel Art",
+  "description": "Juego de lucha 2D en pixel art ambientado en Dragon Ball con físicas de impacto realistas, choques de poderes, sistema de combos único y partículas detalladas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
